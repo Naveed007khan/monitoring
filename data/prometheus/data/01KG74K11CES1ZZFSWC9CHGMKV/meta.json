@@ -1,0 +1,31 @@
+{
+	"ulid": "01KG74K11CES1ZZFSWC9CHGMKV",
+	"minTime": 1769688000000,
+	"maxTime": 1769752800000,
+	"stats": {
+		"numSamples": 3134691,
+		"numFloatSamples": 3134691,
+		"numSeries": 8320,
+		"numChunks": 25028
+	},
+	"compaction": {
+		"level": 2,
+		"sources": [
+			"01KG6PPWFBGZ3DTV3KFWDR2821",
+			"01KG74JVBNTXCRRFDS9YGVD4RH"
+		],
+		"parents": [
+			{
+				"ulid": "01KG6PPWFBGZ3DTV3KFWDR2821",
+				"minTime": 1769688000000,
+				"maxTime": 1769695200000
+			},
+			{
+				"ulid": "01KG74JVBNTXCRRFDS9YGVD4RH",
+				"minTime": 1769751657483,
+				"maxTime": 1769752800000
+			}
+		]
+	},
+	"version": 1
+}

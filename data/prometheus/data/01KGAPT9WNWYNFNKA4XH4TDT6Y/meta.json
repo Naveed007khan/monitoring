@@ -1,0 +1,18 @@
+{
+	"ulid": "01KGAPT9WNWYNFNKA4XH4TDT6Y",
+	"minTime": 1769875200240,
+	"maxTime": 1769882400000,
+	"stats": {
+		"numSamples": 2570763,
+		"numFloatSamples": 2570763,
+		"numSeries": 7130,
+		"numChunks": 17435
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01KGAPT9WNWYNFNKA4XH4TDT6Y"
+		]
+	},
+	"version": 1
+}
